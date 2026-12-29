@@ -1,87 +1,70 @@
-# Dmytro Nagornyy · Y3K NOTFOUND
+<p align="center">
+  <a href="https://nagornyydmytro.github.io/nagornyydmytro/"><img src="brand/signal-banner.png" alt="Y3K NOTFOUND — Dmytro Nagornyy. Make complexity useful." width="100%"></a>
+</p>
 
-**Product builder · AI-assisted software engineering · Automation & applied mathematics**
+I’m **Dmytro Nagornyy**, an independent product builder focused on AI-assisted software engineering, automation and applied data systems. I define product requirements, design architectures and experiments, and coordinate implementation, testing and acceptance using AI-assisted development.
 
-I design and build software products at the intersection of AI, automation, data and practical operations. I lead product requirements, architecture, experiment design and acceptance, using AI-assisted development and testing to turn ideas into working systems.
+**[Explore my portfolio →](https://nagornyydmytro.github.io/nagornyydmytro/)** &nbsp; · &nbsp; [Work with me](https://freelancehunt.com/freelancer/y3k_notfound.html)
 
-[**↗ Explore my full product portfolio**](https://nagornyydmytro.github.io/nagornyydmytro/)
+## Selected work
 
-## Selected products
+<table>
+  <tr>
+    <td width="50%"><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-eeg"><img src="brand/card-eeg.png" alt="EEG Studio — biosignal research workspace, real demo with synthetic signals" width="100%"></a><br><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-eeg"><strong>EEG Studio</strong></a></td>
+    <td width="50%"><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-kerber"><img src="brand/card-kerber.png" alt="KERBER — AI-assisted software development coordination, real demo" width="100%"></a><br><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-kerber"><strong>KERBER</strong></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-h2i"><img src="brand/card-h2i.png" alt="Hand2Insight — analytics and coaching, real demo with synthetic data" width="100%"></a><br><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-h2i"><strong>Hand2Insight</strong></a></td>
+    <td width="50%"><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-orng"><img src="brand/card-orng.png" alt="ORNG LED CONTROL — audio-reactive lighting and simulation, real demo" width="100%"></a><br><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-orng"><strong>ORNG LED CONTROL</strong></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-yolo"><img src="brand/card-yolo.png" alt="STAFF HUB / YOLO Staff — native weekly schedule output with fictional demo data" width="100%"></a><br><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-yolo"><strong>STAFF HUB / YOLO Staff</strong></a></td>
+    <td width="50%"><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-syntrix"><img src="brand/card-syntrix.png" alt="SYNTRIX — native technical animation output" width="100%"></a><br><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-syntrix"><strong>SYNTRIX</strong></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-classroom"><img src="brand/card-classroom.png" alt="CLASSROOM — generated mathematics worksheet, native output" width="100%"></a><br><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-classroom"><strong>CLASSROOM</strong></a></td>
+    <td width="50%"><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-firefly"><img src="brand/card-firefly.png" alt="FIREFLY — native monitoring notification card with synthetic timeline" width="100%"></a><br><a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-firefly"><strong>FIREFLY</strong></a></td>
+  </tr>
+</table>
+
+<sub>Actual product captures and native outputs from safe demonstrations. Each image links to its case study, including the current development status.</sub>
+
+## The ecosystem
+
+| Focus | Products |
+|---|---|
+| AI & agents | KERBER · OMEN · SKY · AXON |
+| Research & analytics | EEG Studio · Hand2Insight · NONCE · SpendLens |
+| Business & education | STAFF HUB / YOLO Staff · TASKA · CLASSROOM · MERIDIAN · PrepLine · ORNG Menu Cost Sync |
+| Connected systems | FIREFLY · KELLAN · AKARI · IRIS Control · IRIS Vision · Sonya Feeder · ORNG LED CONTROL · LELEKA |
+| Media & digital experiences | SYNTRIX · ORNG PROMO · YOLO PROMO · YOLO APEX · ORNG Capsule · Під подушку |
+
+**[All 28 product cases →](https://nagornyydmytro.github.io/nagornyydmytro/)**
+
+## Engineering
+
+- **Applications:** Python · TypeScript · JavaScript · Kotlin · React · Vue
+- **Infrastructure & integration:** Cloudflare Workers · FastAPI · REST APIs · SQL · Telegram
+- **Research & data:** NumPy · SciPy · scikit-learn · OpenCV
+
+**Education:** BSc in mathematics; MSc track in Mathematical Methods of Artificial Intelligence, Taras Shevchenko National University of Kyiv.
+
+## Activity & recognition
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-eeg"><img src="https://raw.githubusercontent.com/nagornyydmytro/nagornyydmytro/main/docs/assets/eeg-signal.png" alt="EEG Studio signal workspace with synthetic signals" width="100%"></a>
-<h3>EEG Studio</h3>
-<p>Biosignal research workbench with live traces, spectral analysis, guided experiments, simulation and reports.</p>
-<p><strong>Python · SciPy · scikit-learn · FastAPI</strong></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-h2i"><img src="https://raw.githubusercontent.com/nagornyydmytro/nagornyydmytro/main/docs/assets/h2i-ev-dynamics.png" alt="Hand2Insight analytics with fictional values" width="100%"></a>
-<h3>Hand2Insight</h3>
-<p>Analytics and coaching workspace for comparing historical statistics, reference profiles and progress.</p>
-<p><strong>Python · JavaScript · Web analytics</strong></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-kerber"><img src="https://raw.githubusercontent.com/nagornyydmytro/nagornyydmytro/main/docs/assets/kerber-project-overview.png" alt="KerberForge development interface with fictional projects" width="100%"></a>
-<h3>KERBER</h3>
-<p>AI-assisted development coordination, checkpoints, recoverable task state and evidence-linked handoffs.</p>
-<p><strong>TypeScript · Git · Telegram</strong></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-orng"><img src="https://raw.githubusercontent.com/nagornyydmytro/nagornyydmytro/main/docs/assets/orng-auto-catalog.png" alt="ORNG LED CONTROL simulated lighting interface" width="100%"></a>
-<h3>ORNG LED CONTROL</h3>
-<p>Audio-reactive lighting control, scene generation, operator console and simulation.</p>
-<p><strong>Python · TypeScript · Vue · Art-Net</strong></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-syntrix"><img src="https://raw.githubusercontent.com/nagornyydmytro/nagornyydmytro/main/docs/assets/syntrix-gear-still.png" alt="SYNTRIX technical animation prototype render" width="100%"></a>
-<h3>SYNTRIX</h3>
-<p>Experimental technical-content pipeline for reusable scenes, rendering and quality-controlled delivery.</p>
-<p><strong>TypeScript · Python · Blender · Three.js</strong></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://nagornyydmytro.github.io/nagornyydmytro/#case-classroom"><img src="https://raw.githubusercontent.com/nagornyydmytro/nagornyydmytro/main/docs/assets/classroom-fractions.png" alt="Worksheet generated by Classroom Assistant on fictional exercises" width="100%"></a>
-<h3>CLASSROOM</h3>
-<p>Education workflow automation for assignments, submissions, review and administrative records.</p>
-<p><strong>TypeScript · Google APIs · Cloudflare Workers · Telegram</strong></p>
-</td>
+<td align="center" width="33%"><strong>28</strong><br>product cases</td>
+<td align="center" width="33%"><strong>10</strong><br>demonstration families</td>
+<td align="center" width="33%"><strong>×2</strong><br>Pull Shark</td>
 </tr>
 </table>
 
-<sub>Real product captures and native outputs drawn from isolated demonstrations with synthetic data. The linked case studies include videos, capabilities and the current stage of verification.</sub>
+GitHub Pro · Developer Program Member · Quickdraw · YOLO · Pull Shark ×2
 
-## Product ecosystem
+[View my live GitHub activity and achievements](https://github.com/nagornyydmytro) · [Public engineering: ORNG LED CONTROL](https://github.com/nagornyydmytro/ORNG-LED-CONTROL-V1)
 
-- **AI and agents:** KERBER, OMEN, SKY, AXON.
-- **Research and analytics:** EEG Studio, Hand2Insight, NONCE.
-- **Business and education automation:** TASKA, CLASSROOM, MERIDIAN, STAFF HUB / YOLO Staff, PrepLine, SpendLens, ORNG Menu Cost Sync.
-- **Connected systems and civil services:** FIREFLY, KELLAN, AKARI, LELEKA, ORNG LED CONTROL, IRIS Control, IRIS Vision, Sonya Feeder.
-- **Media and interactive experiences:** SYNTRIX, ORNG PROMO, YOLO PROMO, YOLO APEX, ORNG Capsule, Під подушку.
+## Let's connect
 
-The [portfolio](https://nagornyydmytro.github.io/nagornyydmytro/) is the product catalog. Public demonstrations do not require publication of private source code.
+Based in Kyiv, Ukraine. Interested in building useful software products, AI-driven automation and practical engineering collaborations.
 
-## Public engineering
-
-- [ORNG LED CONTROL](https://github.com/nagornyydmytro/ORNG-LED-CONTROL-V1) — an audio-reactive lighting engine and operator console.
-- [Data Cleanup Examples](https://github.com/nagornyydmytro/apify-data-cleanup-examples) — Python, Node.js, n8n and MCP integration examples for data cleanup and validation.
-
-<!-- PUBLIC-METRICS:START -->
-**3 merged public pull requests** across the two selected repositories · [Pull Shark ×2](https://github.com/nagornyydmytro?achievement=pull-shark&tab=achievements) · [GitHub contribution activity](https://github.com/nagornyydmytro#year-list-container)
-
-<sub>Public activity snapshot verified 29 December 2026.</sub>
-<!-- PUBLIC-METRICS:END -->
-
-## Core stack
-
-Python · TypeScript · JavaScript · SQL · Vue · React · Django · FastAPI · REST API · Cloudflare Workers/D1 · Telegram · Docker · Git/GitHub · NumPy · SciPy · scikit-learn
-
-## Mathematical foundations
-
-BSc in Mathematics, Taras Shevchenko National University of Kyiv (2021–2025). MSc studies in Mathematical Methods of Artificial Intelligence. Undergraduate research: two-dimensional SIMP topology optimization and random-forest surrogate modeling.
-
-**[Portfolio](https://nagornyydmytro.github.io/nagornyydmytro/) · [GitHub](https://github.com/nagornyydmytro)**
+[Portfolio](https://nagornyydmytro.github.io/nagornyydmytro/) · [Discuss a project on Freelancehunt](https://freelancehunt.com/freelancer/y3k_notfound.html) · [GitHub](https://github.com/nagornyydmytro)
