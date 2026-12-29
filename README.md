@@ -2,6 +2,8 @@
 
 **Developer & product builder | AI-assisted software engineering, automation and applied data systems**
 
+[**Explore my engineering portfolio →**](https://nagornyydmytro.github.io/nagornyydmytro/)
+
 I build practical software where AI, automation and data meet real workflows. My focus is turning requirements into clear system designs, reliable integrations and usable interfaces, with measurable verification and explicit release gates.
 
 I work with AI coding and review tools as part of the development process. I lead product direction, architecture decisions, experiment design and acceptance; implementation is AI-assisted. I distinguish prototypes, offline demonstrations and validated releases from live commercial or scientific outcomes.
@@ -21,10 +23,6 @@ Private code and operational records are not shared. Demonstrations use isolated
 
 - [**ORNG LED Control**](https://github.com/nagornyydmytro/ORNG-LED-CONTROL-V1) — Audio-reactive lighting control with a Python rendering engine, Vue control desk, safe simulation and Art-Net integration.
 - [**Data Cleanup Examples**](https://github.com/nagornyydmytro/apify-data-cleanup-examples) — Python, Node.js, n8n and MCP examples for dataset deduplication, domain checks, URL health and crawler policies.
-- [**Simple Chat**](https://github.com/nagornyydmytro/Project-7) — Academic full-stack Django REST and Vue chat with JWT authentication, HTTP polling and Docker Compose.
-- [**Django Basics**](https://github.com/nagornyydmytro/Django-Basics) — Academic Django blog and account-management project combining templates, REST API, Vue and a containerized MySQL setup.
-- [**Design Patterns in Java**](https://github.com/nagornyydmytro/Patterns) — Java learning examples covering object-oriented design, UML, SOLID and creational, structural and behavioral patterns.
-- [**University Accounting System**](https://github.com/nagornyydmytro/Project28University) — Academic C/C++ command-line prototype for student records, staff and scholarship accounting, with test sources.
 
 ## Technology
 
@@ -43,7 +41,7 @@ BSc, Mechanics and Mathematics (2021–2025); pursuing an MSc in Mathematical Me
 
 | Metric (public scope only) | Count |
 |---|---:|
-| Public repositories owned | 7 |
+| Original public repositories (historical snapshot, excluding portfolio) | 7 |
 | Distinct account-linked commits in original public default-branch histories, trailing 365 days | 182 |
 | Authored public PRs | 0 |
 | Authored merged public PRs | 0 |
