@@ -1,0 +1,21 @@
+{
+  "public_repositories": 7,
+  "public_original_projects": 7,
+  "public_authored_prs": 0,
+  "public_merged_prs": 0,
+  "public_owned_default_branch_authored_commits_365d": 182,
+  "public_code_languages_bytes": {
+    "Python": 3139857,
+    "TypeScript": 1274524,
+    "Vue": 361550,
+    "Java": 226336,
+    "CSS": 63813,
+    "PowerShell": 46164,
+    "C++": 37045,
+    "Shell": 24822,
+    "HTML": 23062,
+    "JavaScript": 6811,
+    "Dockerfile": 1338,
+    "Batchfile": 156
+  }
+}
