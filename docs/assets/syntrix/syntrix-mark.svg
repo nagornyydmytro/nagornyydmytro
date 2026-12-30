@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1003 964" width="1003" height="964" fill="none" role="img" aria-label="SYNTRIX">
+  <!-- Canonical master: UNION(lime) MINUS UNION(all 4 original black paths). Exact coords from references/logo raw.svg. -->
+  <defs>
+    <mask id="syntrix-subtract-black" maskUnits="userSpaceOnUse" x="0" y="0" width="1003" height="964">
+      <rect x="0" y="0" width="1003" height="964" fill="#fff"/>
+      <path fill="#000" d="M307.277 321.3H414.377L685.952 642.6H578.852L307.277 321.3Z"/>
+      <path fill="#000" d="M685.951 321.3H578.851L307.276 642.6H414.376L685.951 321.3Z"/>
+      <path fill="#000" d="M1002.15 0H850.427L578.852 321.3H730.577L1002.15 0Z"/>
+      <path fill="#000" d="M414.375 642.599H271.575L0 963.899H142.8L414.375 642.599Z"/>
+    </mask>
+  </defs>
+  <g mask="url(#syntrix-subtract-black)">
+    <circle cx="406.55" cy="387.6" r="206.55" fill="#C7F401"/>
+    <circle cx="595.251" cy="576.3" r="206.55" fill="#C7F401"/>
+    <rect x="406.549" y="181.05" width="188.7" height="601.8" fill="#C7F401"/>
+    <rect x="528.951" y="181.05" width="188.7" height="140.25" fill="#C7F401"/>
+    <rect x="284.148" y="642.599" width="188.7" height="140.25" fill="#C7F401"/>
+  </g>
+</svg>

@@ -527,3 +527,122 @@ body{letter-spacing:0;font-variant-numeric:tabular-nums}
 @media (max-width: 900px) {
   .gallery video { max-height:calc(100dvh - 136px); }
 }
+
+/* Product case presentation — Unslop editorial pass.
+   A case is an editorial feature story, not the catalog cover repeated at page scale. */
+.product-case-page main { min-width:0; }
+.product-case-page .case-title { padding:40px 0 24px; }
+.product-case-page .case-top { display:grid; grid-template-columns:minmax(0,1fr) minmax(280px,.82fr); align-items:end; gap:clamp(24px,5vw,80px); margin-top:24px; }
+.product-case-page .case-top>div { min-width:0; }
+.product-case-page .case-title h1 { margin:8px 0 0; font-size:clamp(44px,6vw,84px); line-height:.98; letter-spacing:-.035em; overflow-wrap:anywhere; }
+.product-case-page .case-top .intro { font-size:clamp(19px,2vw,28px); line-height:1.4; letter-spacing:-.018em; font-weight:500; max-width:38ch; color:var(--fg); margin:0; padding:0; }
+.product-case-page .case-title .case-identity { margin:0 0 14px; width:64px; height:64px; object-fit:contain; }
+.product-case-page .product-stage { margin:0 auto 32px; min-width:0; }
+.product-case-page .product-stage .variant-output { min-width:0; }
+.product-case-page .hero-media-grid { display:grid; gap:24px; align-items:start; justify-content:center; }
+.product-case-page .hero-landscape { grid-template-columns:minmax(0,1fr); }
+.product-case-page .hero-portraits { grid-template-columns:repeat(auto-fit,minmax(0, min(30%, 324px))); justify-content:center; }
+.product-case-page .hero-evidence { min-width:0; width:100%; margin:0; }
+.product-case-page .hero-evidence .media-open,.product-case-page .chapter-gallery .media-open { display:block; width:100%; margin:0; padding:0; background:none!important; border:0; color:inherit; cursor:zoom-in; text-align:left; }
+.product-case-page .hero-evidence img,.product-case-page .chapter-gallery img { display:block; max-width:100%; width:100%; height:auto; max-height:none; margin:0; object-fit:contain; aspect-ratio:auto!important; background:none!important; border:0; }
+.product-case-page .hero-landscape .hero-evidence img { max-height:82vh; width:auto; max-width:100%; margin-inline:auto; }
+.product-case-page .hero-landscape .hero-evidence .media-open { width:max-content; max-width:100%; margin-inline:auto; }
+.product-case-page .hero-portraits .hero-evidence img { max-height:720px; height:auto; width:auto; max-width:100%; margin-inline:auto; }
+.product-case-page .hero-portraits .hero-evidence .media-open { width:max-content; max-width:100%; margin-inline:auto; }
+.product-case-page .hero-evidence figcaption { max-width:64ch; font-size:14px; line-height:1.5; margin:10px auto 0; color:var(--muted); text-align:center; }
+.product-case-page .hero-evidence .media-open:focus-visible,.product-case-page .chapter-gallery .media-open:focus-visible { outline:2px solid var(--accent); outline-offset:4px; border-radius:4px; }
+.product-case-page .case-meta { margin:0 auto 22px; padding:22px 0; gap:28px; border-top:0; border-bottom:1px solid var(--line); }
+.product-case-page .case-meta dt { font-size:12px; letter-spacing:0; text-transform:none; font-weight:600; }
+.product-case-page .case-meta dd { font-size:14px; line-height:1.55; }
+.product-case-page .case-index { border:0; gap:12px 24px; margin:0 auto 20px; padding:0; }
+.product-case-page .case-index a { min-height:44px; text-decoration:underline; text-underline-offset:4px; font-size:14px; }
+.product-case-page .editorial-group { padding:44px 0; scroll-margin-top:24px; }
+.product-case-page .editorial-group-head { margin-bottom:24px; }
+.product-case-page .editorial-group-head h2,.product-case-page .demonstration .section-head h2 { font-size:clamp(30px,3.6vw,50px); letter-spacing:-.035em; line-height:1.1; margin:0; }
+.product-case-page .editorial-group-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 48px; }
+.product-case-page .editorial-block { border:0; display:block; padding:0; min-width:0; margin:0; }
+.product-case-page .editorial-block>div:first-child .list-label { display:none; }
+.product-case-page .editorial-block h2 { font-size:clamp(21px,2.1vw,28px); line-height:1.2; letter-spacing:-.018em; margin:0 0 14px; }
+.product-case-page .editorial-block .body { max-width:100%; color:var(--fg); }
+.product-case-page .editorial-block .body p { font-size:clamp(16px,1.35vw,19px); line-height:1.65; margin:0 0 10px; overflow-wrap:anywhere; }
+.product-case-page .intent-group .editorial-group-grid { gap:24px 48px; }
+.product-case-page .intent-group .editorial-block { padding:0 0 8px; }
+.product-case-page .intent-group .editorial-block .body { max-width:60ch; }
+.product-case-page .demonstration { border:0; padding:48px 0; }
+.product-case-page .demonstration .section-head { align-items:end; gap:16px; margin-bottom:16px; }
+.product-case-page .demonstration .section-head .eyebrow { display:none; }
+.product-case-page .demo-context { font-size:12px; color:var(--muted); }
+.product-case-page .demo-note { max-width:76ch; margin:0 0 22px; font-size:14px; line-height:1.6; color:var(--muted); }
+.product-case-page .visual-chapters { display:grid; gap:16px; min-width:0; }
+.product-case-page .visual-chapter { min-width:0; border:1px solid var(--line); border-radius:12px; padding:0 24px; background:transparent; }
+.product-case-page .chapter-summary { cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:72px; padding:14px 0; }
+.product-case-page .chapter-summary::-webkit-details-marker { display:none; }
+.product-case-page .chapter-summary::after { content:'+'; font-weight:400; color:var(--muted); font-size:25px; line-height:1; min-width:16px; }
+.product-case-page .visual-chapter[open] .chapter-summary::after { content:'−'; }
+.product-case-page .chapter-summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.product-case-page .chapter-title { font-size:clamp(18px,2vw,25px); font-weight:700; letter-spacing:-.02em; line-height:1.25; flex:1; min-width:0; overflow-wrap:anywhere; }
+.product-case-page .chapter-meta { font-size:13px; color:var(--muted); white-space:nowrap; }
+.product-case-page .chapter-description { color:var(--muted); font-size:15px; line-height:1.55; margin:0 0 22px; max-width:70ch; }
+.product-case-page .chapter-gallery { display:grid!important; grid-template-columns:repeat(6,minmax(0,1fr)); gap:24px; align-items:start; margin:0 0 24px; }
+.product-case-page .chapter-gallery figure { min-width:0; width:100%; margin:0; grid-column:1/-1; }
+.product-case-page .chapter-gallery figure[data-orientation=portrait] { grid-column:span 2; max-width:352px; justify-self:center; }
+.product-case-page .chapter-gallery figure[data-orientation=portrait] .media-open { width:max-content; max-width:100%; margin-inline:auto; }
+.product-case-page .chapter-gallery figure[data-orientation=portrait] img { width:auto; height:auto; max-width:100%; max-height:720px; margin-inline:auto; }
+.product-case-page .chapter-gallery figure[data-orientation=landscape] .media-open { width:max-content; max-width:100%; margin-inline:auto; }
+.product-case-page .chapter-gallery figure[data-orientation=landscape] img { width:auto; max-width:100%; max-height:none; height:auto; margin-inline:auto; }
+.product-case-page .chapter-gallery figcaption { font-size:14px; line-height:1.5; color:var(--muted); max-width:68ch; margin:12px auto 0; text-align:center; }
+.product-case-page .chapter-gallery video,.product-case-page .chapter-gallery iframe { display:block; width:auto; max-width:100%; max-height:75vh; height:auto; object-fit:contain; background:transparent!important; margin-inline:auto; border:0; }
+.product-case-page .chapter-gallery iframe { width:100%; aspect-ratio:16/10; }
+.product-case-page .visual-unavailable { padding:12px 0; color:var(--muted); font-size:15px; }
+.product-case-page .function-group .editorial-group-grid { grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); align-items:start; }
+.product-case-page .function-group .editorial-block .body h3,.product-case-page .engineering-group .editorial-block .body h3 { font-size:17px; margin:20px 0 8px; }
+.product-case-page .editorial-block .body h3:first-child { margin-top:0; }
+.product-case-page .editorial-block .feature-list { padding-inline-start:18px; margin:8px 0 18px; }
+.product-case-page .editorial-block .feature-list li { font-size:15px; line-height:1.6; padding:2px 0; }
+.product-case-page .engineering-group { padding-bottom:64px; }
+@media (max-width:900px) {
+ .product-case-page .chapter-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .product-case-page .chapter-gallery figure[data-orientation=portrait] { grid-column:span 1; }
+ .product-case-page .hero-portraits { grid-template-columns:repeat(auto-fit,minmax(0,min(31%,280px))); gap:16px; }
+}
+@media (max-width:660px) {
+ .product-case-page .case-title { padding:20px 0 18px; }
+ .product-case-page .case-top { grid-template-columns:minmax(0,1fr); gap:16px; margin-top:16px; }
+ .product-case-page .case-title h1 { font-size:clamp(38px,11.5vw,58px); letter-spacing:-.025em; line-height:1.05; }
+ .product-case-page .case-top .intro { font-size:19px; line-height:1.4; }
+ .product-case-page .case-title .case-identity { width:48px; height:48px; margin-bottom:12px; }
+ .product-case-page .hero-landscape .hero-evidence img { max-height:none; width:100%; height:auto; }
+ .product-case-page .hero-portraits { grid-template-columns:minmax(0,1fr); gap:16px; }
+ .product-case-page .hero-portraits .hero-evidence { max-width:298px; justify-self:center; }
+ /* Extra hero phones are repeated in the chapter gallery; mobile hero keeps the primary real view at readable size. */
+ .product-case-page .hero-portraits .hero-evidence:nth-child(n+2) { display:none; }
+ .product-case-page .product-stage { margin-bottom:24px; }
+ .product-case-page .hero-evidence figcaption { font-size:13px; }
+ .product-case-page .case-meta { grid-template-columns:minmax(0,1fr); gap:16px; padding:12px 0 22px; }
+ .product-case-page .case-meta div:last-child { grid-column:auto; }
+ .product-case-page .case-index { gap:4px 16px; margin-bottom:0; }
+ .product-case-page .case-index a { font-size:13px; }
+ .product-case-page .editorial-group,.product-case-page .demonstration { padding:28px 0; }
+ .product-case-page .editorial-group-head { margin-bottom:20px; }
+ .product-case-page .editorial-group-grid,.product-case-page .function-group .editorial-group-grid { grid-template-columns:minmax(0,1fr); gap:22px; }
+ .product-case-page .editorial-block h2 { font-size:24px; margin-bottom:8px; }
+ .product-case-page .editorial-block .body p { font-size:16px; line-height:1.6; }
+ .product-case-page .demonstration .section-head { flex-wrap:wrap; gap:6px; }
+ .product-case-page .visual-chapter { padding:0 12px; border-radius:8px; }
+ .product-case-page .chapter-summary { min-height:64px; gap:10px; }
+ .product-case-page .chapter-meta { font-size:12px; }
+ .product-case-page .chapter-description { margin-bottom:16px; font-size:14px; }
+ .product-case-page .chapter-gallery { grid-template-columns:minmax(0,1fr); gap:22px; margin-bottom:18px; }
+ .product-case-page .chapter-gallery figure[data-orientation=portrait] { grid-column:1/-1; width:100%; max-width:300px; }
+ .product-case-page .chapter-gallery figure[data-orientation=portrait] img { max-height:unset; max-width:100%; }
+ .product-case-page .chapter-gallery figcaption { font-size:13px; }
+}
+.product-case-page .evidence-scope { margin:18px 0 0; font-size:13px; line-height:1.6; color:var(--muted); }
+.product-case-page .evidence-scope p { margin:0 0 8px; }
+/* Pure portrait evidence chapters center short sets and use native-width columns. */
+@media (min-width:901px) {
+ .product-case-page .chapter-gallery:has(figure[data-orientation=portrait]):not(:has(figure:not([data-orientation=portrait]))) { grid-template-columns:repeat(auto-fit,minmax(245px,1fr)); justify-content:center; }
+ .product-case-page .chapter-gallery:has(figure[data-orientation=portrait]):not(:has(figure:not([data-orientation=portrait]))) figure[data-orientation=portrait] { grid-column:span 1; }
+ .product-case-page .chapter-gallery:has(figure[data-orientation=portrait]):not(:has(figure:not([data-orientation=portrait]))):not(:has(figure:nth-child(3))) { max-width:752px; margin-inline:auto; }
+ .product-case-page .chapter-gallery:has(figure[data-orientation=portrait]):not(:has(figure:not([data-orientation=portrait]))):not(:has(figure:nth-child(2))) { max-width:352px; }
+}
