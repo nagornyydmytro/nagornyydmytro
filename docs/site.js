@@ -1,33 +1,56 @@
-const root = document.documentElement;
-const theme = document.querySelector('[data-theme-toggle]');
-function savedTheme() { try { return localStorage.getItem('y3k-theme') } catch (_) { return null } }
-function drawTheme() {
- const dark = root.dataset.theme === 'dark';
- if(theme){theme.setAttribute('aria-label', dark?'Switch to light theme':'Switch to dark theme');
- theme.setAttribute('title', dark?'Light theme':'Dark theme');
- theme.innerHTML = dark ? '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.2 2.2m9.8 9.8 2.2 2.2M19.1 4.9l-2.2 2.2M7.1 16.9l-2.2 2.2"/></svg>' : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.2A9 9 0 0 1 9.8 3a9.1 9.1 0 1 0 11.2 11.2Z"/></svg>';}
-}
-if(!root.dataset.theme) root.dataset.theme = savedTheme() || (matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
-drawTheme();
-theme?.addEventListener('click', () => {root.dataset.theme = root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('y3k-theme',root.dataset.theme)}catch(_){} drawTheme()});
-const cards = [...document.querySelectorAll('[data-product-card]')];
-const query = document.querySelector('[data-search]');
-const filters = [...document.querySelectorAll('[data-filter]')];
-let category = 'all';
-function applyFilter() {
- const q = (query?.value || '').toLowerCase().trim();
- let count = 0;
- for(const card of cards){
-  const visible = (category === 'all' || card.dataset.category === category) && (!q || card.dataset.searchText.toLowerCase().includes(q));
-  card.hidden = !visible;
-  if(visible) count++;
+const root=document.documentElement;
+const langButton=document.querySelector('[data-language-toggle]');
+const themeButton=document.querySelector('[data-theme-toggle]');
+const moon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.2A9 9 0 0 1 9.8 3a9.1 9.1 0 1 0 11.2 11.2Z"/></svg>';
+const sun='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.2 2.2m9.8 9.8 2.2 2.2M19.1 4.9l-2.2 2.2M7.1 16.9l-2.2 2.2"/></svg>';
+const lg=()=>root.dataset.language==='ua'?'ua':'en';
+const th=()=>root.dataset.theme==='dark'?'dark':'light';
+function persist(){try{localStorage.setItem('y3k-language',lg());localStorage.setItem('y3k-theme',th())}catch(_){};try{const u=new URL(location.href);u.searchParams.set('lang',lg());u.searchParams.set('theme',th());history.replaceState(null,'',u)}catch(_){}}
+function updateLinks(){
+ for(const link of document.querySelectorAll('a[href]')){
+  let h=link.getAttribute('href');
+  if(!h||h.startsWith('#')||h.startsWith('http:')||h.startsWith('https:')||h.startsWith('mailto:')||link.hasAttribute('download'))continue;
+  const [main,anchor]=h.split('#',2),[path,q='']=main.split('?',2);
+  if(!path.endsWith('.html'))continue;
+  const params=new URLSearchParams(q);params.set('lang',lg());params.set('theme',th());
+  link.setAttribute('href',path+'?'+params.toString()+(anchor!==undefined?'#'+anchor:''));
  }
- const n = document.querySelector('[data-result-count]');
- if(n)n.textContent = count+' '+(count===1?'product':'products');
- const empty = document.querySelector('[data-empty]');
- if(empty)empty.hidden = count!==0;
- for(const f of filters) f.setAttribute('aria-pressed', String(f.dataset.filter===category));
 }
-for(const f of filters) f.addEventListener('click',()=>{category=f.dataset.filter;applyFilter(); if(history.replaceState){const u=new URL(location.href); if(category==='all')u.searchParams.delete('category');else u.searchParams.set('category',category);try{history.replaceState(null,'',u)}catch(_){}}});
+function updateMode(){
+  const l=lg(),t=th(),ua=l==='ua',mode=l+'-'+t;
+  root.lang=ua?'uk':'en';
+  if(langButton){langButton.textContent=ua?'EN':'UA';langButton.title=ua?'English':'Українська';langButton.setAttribute('aria-label',ua?'Switch to English':'Перемкнути на українську')}
+  if(themeButton){themeButton.innerHTML=t==='dark'?sun:moon;themeButton.title=t==='dark'?(ua?'Світла тема':'Light theme'):(ua?'Темна тема':'Dark theme');themeButton.setAttribute('aria-label',themeButton.title)}
+  document.querySelectorAll('[data-visible-mode]').forEach(e=>e.textContent=(ua?'UA':'EN')+' · '+(t==='dark'?(ua?'Темна':'Dark'):(ua?'Світла':'Light')));
+  document.querySelectorAll('[data-variant-switch]').forEach(e=>{
+    if(e.dataset.active===mode)return;
+    const target=e.querySelector('[data-variant-body]'),tmpl=e.querySelector('template[data-variant="'+mode+'"]');
+    if(!target)return;
+    target.querySelectorAll('video').forEach(v=>v.pause());
+    target.replaceChildren(tmpl?tmpl.content.cloneNode(true):document.createTextNode(''));
+    e.dataset.active=mode;
+  });
+  if(query){query.placeholder=ua?'Пошук проєктів':'Search products';query.setAttribute('aria-label',query.placeholder)}
+  applyFilter();updateLinks();
+}
+const cards=[...document.querySelectorAll('.catalog-grid [data-product-card]')],query=document.querySelector('[data-search]'),filters=[...document.querySelectorAll('[data-filter]')];
+let category='all';
+function applyFilter(){
+ const q=(query?.value||'').toLowerCase().trim();let n=0;
+ for(const card of cards){let yes=(category==='all'||card.dataset.category===category)&&(!q||card.dataset.searchText.toLowerCase().includes(q));card.hidden=!yes;if(yes)n++}
+ const count=document.querySelector('[data-result-count]');
+ if(count){let word=lg()==='ua'?(n===1?'проєкт':n>=2&&n<=4?'проєкти':'проєктів'):(n===1?'product':'products');count.textContent=n+' '+word}
+ const empty=document.querySelector('[data-empty]');if(empty)empty.hidden=n>0;
+ filters.forEach(f=>f.setAttribute('aria-pressed',String(f.dataset.filter===category)));
+}
+try{const ini=new URL(location.href).searchParams.get('category');if(filters.some(f=>f.dataset.filter===ini))category=ini}catch(_){}
+filters.forEach(f=>f.addEventListener('click',()=>{category=f.dataset.filter;applyFilter();try{const u=new URL(location.href);category==='all'?u.searchParams.delete('category'):u.searchParams.set('category',category);history.replaceState(null,'',u)}catch(_){}}));
 query?.addEventListener('input',applyFilter);
-if(cards.length){const initial = new URL(location.href).searchParams.get('category');if(initial&&filters.some(f=>f.dataset.filter===initial))category=initial;applyFilter()}
+langButton?.addEventListener('click',()=>{root.dataset.language=lg()==='en'?'ua':'en';persist();updateMode()});
+themeButton?.addEventListener('click',()=>{root.dataset.theme=th()==='light'?'dark':'light';persist();updateMode()});
+const dialog=document.querySelector('.lightbox');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lightbox]');if(!b||!dialog)return;const img=dialog.querySelector('img');img.src=b.dataset.lightbox;img.alt=b.getAttribute('aria-label')||'';dialog.showModal()});
+dialog?.querySelector('[data-close-lightbox]')?.addEventListener('click',()=>dialog.close());
+dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+dialog?.addEventListener('close',()=>{dialog.querySelector('img').removeAttribute('src')});
+updateMode();
