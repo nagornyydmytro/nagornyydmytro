@@ -471,3 +471,59 @@ body{letter-spacing:0;font-variant-numeric:tabular-nums}
 .readme-grid article:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 16px)/2)}
 .markdown-review td[colspan="2"]{text-align:center}
 .markdown-review td[colspan="2"] img{margin-inline:auto}
+
+/* Mobile editorial layout: real product material at readable scale. */
+@media (max-width: 660px) {
+  html { scroll-padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+  body { padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+  .nav { min-height: 64px; }
+  .wordmark { min-height: 44px; align-items: center; }
+  .language-toggle, .theme-toggle { min-width: 44px; min-height: 44px; }
+  .catalog-controls { position: static; padding: 16px 0; gap: 12px; }
+  .filter-scroll { display:flex; flex-wrap:wrap; overflow:visible; gap:8px; width:100%; }
+  .filter { font-size: 12px; min-height: 44px; padding: 8px 12px; white-space:normal; }
+  .search input { min-height: 44px; font-size:16px; }
+  .catalog-grid, .featured-grid { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .catalog-card, .featured-card { min-width:0; }
+  .catalog-card .cover, .featured-card .cover { width:100%; }
+  .cat-meta h2,.featured-meta h3 { font-size:21px; line-height:1.2; }
+  .cat-meta p { font-size:14px; line-height:1.5; }
+  .cat-meta .eyebrow { font-size:11px; }
+  .featured-meta p { display:block; font-size:14px; line-height:1.5; }
+  .focus-band a { font-size:12px; min-height:44px; }
+  .case-index { flex-wrap:wrap; overflow:visible; gap:4px 16px; }
+  .case-index a { display:inline-flex; align-items:center; min-height:44px; }
+  .profile-index a { min-height:44px; }
+  .gallery figcaption,.case-cover figcaption { font-size:13px; }
+  .gallery .media-open { touch-action:manipulation; }
+  .lightbox { max-width:calc(100vw - 16px); width:max-content; max-height:calc(100dvh - 40px); padding:8px; margin:auto; }
+  .lightbox>img { max-height:calc(100dvh - 124px); max-width:calc(100vw - 34px); }
+  .lightbox>button { width:44px; height:44px; }
+  .mobile-nav { padding-bottom:calc(8px + env(safe-area-inset-bottom, 0px)); }
+  .mobile-nav a { min-height:54px; font-size:11px; }
+}
+@media (max-width: 360px) {
+  .hero h1 { font-size:clamp(42px,13.5vw,48px); }
+  .section-head { align-items:flex-start; flex-wrap:wrap; gap:8px; }
+  .section-head .line-link { white-space:normal; }
+  .filter { padding-inline:10px; }
+  .case-top .intro { font-size:19px; }
+}
+@media (max-width: 660px) {
+  .bio { grid-template-columns:minmax(0,1fr); }
+  .bio>div,.profile-index,.profile-section,.bio-details { min-width:0; max-width:100%; }
+  .profile-index { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .profile-index a { min-width:0; overflow-wrap:anywhere; }
+  .profile-section p,.profile-section li { overflow-wrap:anywhere; }
+}
+/* The cover is the brand surface; no fabricated light/dark boxes behind exact marks. */
+.case-identity,.brand-mark { background:transparent!important; padding:0!important; border-radius:0!important; }
+:root[data-theme=dark] .case-title:has(img[src*="/hand2insight/"]) .case-identity,
+:root[data-theme=dark] .case-title:has(img[src*="/meridian/"]) .case-identity,
+:root[data-theme=dark] .case-title:has(img[src*="/prepline/"]) .case-identity { display:none!important; }
+/* Native color marks remain fully visible inside their product-specific cover. */
+.gallery video { max-height:min(75vh,760px); object-fit:contain; width:100%; scroll-margin-top:16px; scroll-margin-bottom:100px; }
+.lightbox>button { min-width:44px; min-height:44px; }
+@media (max-width: 900px) {
+  .gallery video { max-height:calc(100dvh - 136px); }
+}
