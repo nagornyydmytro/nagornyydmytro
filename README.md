@@ -2,7 +2,7 @@
 
 I combine mathematical thinking, software engineering, AI and product architecture to address real problems.
 
-[Explore my portfolio](https://nagornyydmytro.github.io/nagornyydmytro/) · [Discuss a project](https://freelancehunt.com/freelancer/y3k_notfound.html) · [LinkedIn](https://www.linkedin.com/in/dmytro-nagornyy-962312290/)
+[Explore my portfolio](https://nagornyydmytro.github.io/nagornyydmytro/) · [Discuss a project](https://freelancehunt.com/freelancer/y3k_notfound.html) · [LinkedIn](https://www.linkedin.com/in/dmytro-nagornyy-962312290/) · [Telegram](https://t.me/y3k_notfound)
 
 ## Selected work
 
