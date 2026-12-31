@@ -30,6 +30,9 @@ function updateMode(){
     target.replaceChildren(tmpl?tmpl.content.cloneNode(true):document.createTextNode(''));
     e.dataset.active=mode;
   });
+  const swap=(el,attr,tpl)=>{const cur=el.getAttribute(attr),next=cur.slice(0,cur.indexOf('assets/')+7)+tpl.replace('{m}',mode);if(cur!==next)el.setAttribute(attr,next)};
+  document.querySelectorAll('[data-v]').forEach(e=>swap(e,'src',e.dataset.v));
+  document.querySelectorAll('[data-lv]').forEach(e=>swap(e,'data-lightbox',e.dataset.lv));
   if(query){query.placeholder=ua?'Пошук проєктів':'Search products';query.setAttribute('aria-label',query.placeholder)}
   applyFilter();updateLinks();
 }
