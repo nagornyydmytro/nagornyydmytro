@@ -10,6 +10,8 @@ Interface examples use fictional demonstration data and are not commercial resul
 
 ### AI & Automation
 
+<p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/iris/"><img src="docs/assets/iris/github-cover-v8.webp" width="100%" alt="IRIS: On-site vision agents and one control panel for cameras, people analytics and alerts."></a></p>
+
 <p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/kerber/"><img src="docs/assets/kerber/github-cover-v8.webp" width="49%" alt="KERBER: Local AI engineering orchestration with project checkpoints, evidence and human authority."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/omen/"><img src="docs/assets/omen/github-cover-v8.webp" width="49%" alt="OMEN: Personal hybrid AI workspace across desktop, Telegram, local and cloud models."></a></p>
 
 <p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/axon/"><img src="docs/assets/axon/github-cover-v8.webp" width="49%" alt="AXON: Software-product and commercial research workspace grounded in verified utility and measured economics."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/syntrix/"><img src="docs/assets/syntrix/github-cover-v8.webp" width="49%" alt="SYNTRIX: Software-driven media studio for research, structured production, quality control and distribution governance."></a></p>
@@ -27,6 +29,8 @@ Interface examples use fictional demonstration data and are not commercial resul
 <p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/staff-hub/"><img src="docs/assets/staff-hub/github-cover-v8.webp" width="49%" alt="STAFF HUB: One operating surface for shifts, payroll, sales intelligence and multi-location hospitality administration."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/taska/"><img src="docs/assets/taska/github-cover-v8.webp" width="49%" alt="TASKA: Task planning that connects personal work, group planners, shared access, calendar and Telegram notifications."></a></p>
 
 <p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/prepline/"><img src="docs/assets/prepline/github-cover-v8.webp" width="49%" alt="PrepLine: Event-driven kitchen, bar and handoff workflow with guest-ready order boards and inventory-aware availability."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/meridian/"><img src="docs/assets/meridian/github-cover-v8.webp" width="49%" alt="MERIDIAN: An evidence-driven commerce engineering system for product research, selection, unit economics, listing preparation and operational controls."></a></p>
+
+<p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/promo-hub/"><img src="docs/assets/promo-hub/github-cover-v8.webp" width="49%" alt="Promo Hub: Offers, games and rewards for guests, run from one admin panel."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/capsule/"><img src="docs/assets/capsule/github-cover-v8.webp" width="49%" alt="Capsule: One scan at the table for menu, bill payment and feedback."></a></p>
 
 ### Engineering Systems
 
