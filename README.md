@@ -34,7 +34,7 @@ Interface examples use fictional demonstration data and are not commercial resul
 
 ### Engineering Systems
 
-<p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/orng-led-control/"><img src="docs/assets/orng-led-control/github-cover-v8.webp" width="100%" alt="ORNG LED CONTROL: A local lighting desk that gives a venue one coherent, responsive show control system."></a></p>
+<p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/led-control/"><img src="docs/assets/led-control/github-cover-v8.webp" width="100%" alt="LED Control: A local lighting desk that gives a venue one coherent, responsive show control system."></a></p>
 
 <p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/firefly/"><img src="docs/assets/firefly/github-cover-v8.webp" width="49%" alt="FIREFLY: Availability monitoring and honest power estimation, built around device observations."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/kellan/"><img src="docs/assets/kellan/github-cover-v8.webp" width="49%" alt="KELLAN: A practical household energy telemetry interface for an inverter and battery system."></a></p>
 

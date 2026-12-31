@@ -88,7 +88,7 @@
 .scene-taska{--tone:#7585e8;--vbg:#a5b4fc;--vink:#161a3d}
 .scene-prepline{--tone:#c9508e;--vbg:#0b0b0b;--vink:#f2f2ee}
 .scene-meridian{--tone:#3b3bff;--vbg:#0100fe;--vink:#f4f5ff}
-.scene-orng-led-control{--tone:#f06000;--vbg:#ff6a00;--vink:#1c0c03}
+.scene-led-control{--tone:#f06000;--vbg:#ff6a00;--vink:#1c0c03}
 .scene-firefly{--tone:#c99f10;--vbg:#e9bd1c;--vink:#231c02}
 .scene-kellan{--tone:#2e9e66;--vbg:#3fbf7d;--vink:#05231a}
 .scene-leleka{--tone:#e02826;--vbg:#c21f1d;--vink:#fff3f2}
@@ -131,3 +131,11 @@
 @media (max-width:420px){.header .wordmark{font-size:15px}}
 .hero-social{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
 .hero-social a{font-weight:600;font-size:14px;padding:6px 0}
+
+/* the cover below already carries the mark and the name */
+.case-title .case-identity{display:none!important}
+.case-title h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.case-title .case-top{align-items:baseline}
+.case-title .eyebrow{margin-bottom:0}
+/* the site's case-cover image rule must not resize anything inside a scene */
+.case-cover .scene img{max-height:none;background:none}
