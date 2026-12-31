@@ -30,7 +30,7 @@ Interface examples use fictional demonstration data and are not commercial resul
 
 <p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/prepline/"><img src="docs/assets/prepline/github-cover-v8.webp" width="49%" alt="PrepLine: Event-driven kitchen, bar and handoff workflow with guest-ready order boards and inventory-aware availability."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/meridian/"><img src="docs/assets/meridian/github-cover-v8.webp" width="49%" alt="MERIDIAN: An evidence-driven commerce engineering system for product research, selection, unit economics, listing preparation and operational controls."></a></p>
 
-<p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/promo-hub/"><img src="docs/assets/promo-hub/github-cover-v8.webp" width="49%" alt="Promo Hub: Offers, games and rewards for guests, run from one admin panel."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/capsule/"><img src="docs/assets/capsule/github-cover-v8.webp" width="49%" alt="Capsule: One scan at the table for menu, bill payment and feedback."></a></p>
+<p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/promo-hub/"><img src="docs/assets/promo-hub/github-cover-v8.webp" width="49%" alt="Promo Hub: Offers, games and rewards for guests, run from one admin panel."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/capsule/"><img src="docs/assets/capsule/github-cover-v8.webp" width="49%" alt="Capsule: A venue's own layer over Expirenza for menu, ordering, bill payment and feedback."></a></p>
 
 ### Engineering Systems
 
