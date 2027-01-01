@@ -58,3 +58,13 @@ dialog?.querySelector('[data-close-lightbox]')?.addEventListener('click',()=>dia
 dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 dialog?.addEventListener('close',()=>{dialog.querySelector('img').removeAttribute('src');if(lightboxTrigger?.isConnected)lightboxTrigger.focus({preventScroll:true});lightboxTrigger=null});
 updateMode();
+
+(()=>{const box=document.querySelector('.views');if(!box)return;
+ const live=location.hostname.endsWith('github.io');
+ let seen=false;try{seen=sessionStorage.getItem('y3k-view')==='1'}catch(_){}
+ fetch('https://abacus.jasoncameron.dev/'+(live&&!seen?'hit':'get')+'/pf-9d41c7e2/views',{referrerPolicy:'no-referrer'})
+  .then(r=>r.ok?r.json():Promise.reject())
+  .then(d=>{box.querySelector('b').textContent=Number(d.value).toLocaleString('uk-UA');box.hidden=false;
+   if(live)try{sessionStorage.setItem('y3k-view','1')}catch(_){}})
+  .catch(()=>{});
+})();
