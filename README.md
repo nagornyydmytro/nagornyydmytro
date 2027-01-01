@@ -2,7 +2,7 @@
 
 I combine mathematical thinking, software engineering, AI and product architecture to address real problems.
 
-[Explore my portfolio](https://nagornyydmytro.github.io/nagornyydmytro/) · [Discuss a project](https://freelancehunt.com/freelancer/y3k_notfound.html) · [LinkedIn](https://www.linkedin.com/in/dmytro-nagornyy-962312290/) · [Telegram](https://t.me/y3k_notfound)
+[Explore my portfolio](https://nagornyydmytro.github.io/nagornyydmytro/) · [CV (English)](https://nagornyydmytro.github.io/nagornyydmytro/cv/Dmytro-Nagornyy-CV-EN.pdf) · [CV (українською)](https://nagornyydmytro.github.io/nagornyydmytro/cv/Dmytro-Nagornyy-CV-UA.pdf) · [Discuss a project](https://freelancehunt.com/freelancer/y3k_notfound.html) · [LinkedIn](https://www.linkedin.com/in/dmytro-nagornyy-962312290/) · [Telegram](https://t.me/y3k_notfound)
 
 ## Selected work
 
@@ -15,6 +15,8 @@ Interface examples use fictional demonstration data and are not commercial resul
 <p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/kerber/"><img src="docs/assets/kerber/github-cover-v8.webp" width="49%" alt="KERBER: Local AI engineering orchestration with project checkpoints, evidence and human authority."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/omen/"><img src="docs/assets/omen/github-cover-v8.webp" width="49%" alt="OMEN: Personal hybrid AI workspace across desktop, Telegram, local and cloud models."></a></p>
 
 <p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/axon/"><img src="docs/assets/axon/github-cover-v8.webp" width="49%" alt="AXON: Software-product and commercial research workspace grounded in verified utility and measured economics."></a> <a href="https://nagornyydmytro.github.io/nagornyydmytro/work/syntrix/"><img src="docs/assets/syntrix/github-cover-v8.webp" width="49%" alt="SYNTRIX: Software-driven media studio for research, structured production, quality control and distribution governance."></a></p>
+
+<p align="center"><a href="https://nagornyydmytro.github.io/nagornyydmytro/work/sky/"><img src="docs/assets/sky/github-cover-v8.webp" width="100%" alt="SKY: A voice operator for an Android phone: say “Sky” and the task is done on screen."></a></p>
 
 ### Science & Analytics
 
@@ -46,4 +48,4 @@ Interface examples use fictional demonstration data and are not commercial resul
 
 ## GitHub activity
 
-Verified public achievements: Quickdraw, YOLO and Pull Shark. Current contributions and achievements are visible in the [GitHub profile](https://github.com/nagornyydmytro?tab=achievements). No private repositories are linked.
+Verified public achievements: Quickdraw, YOLO, Pull Shark and Pair Extraordinaire. Current contributions and achievements are visible in the [GitHub profile](https://github.com/nagornyydmytro?tab=achievements). No private repositories are linked.
