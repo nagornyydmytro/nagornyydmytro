@@ -139,5 +139,8 @@
 .case-title .eyebrow{margin-bottom:0}
 /* the site's case-cover image rule must not resize anything inside a scene */
 .case-cover .scene img{max-height:none;background:none}
+/* phone recordings keep the handset ratio */
+.chapter .shot-phone video{aspect-ratio:540/1144;height:auto}
+@media (min-width:761px){.chapter .shots:has(.shot-phone){grid-auto-columns:minmax(0,260px)}}
 
 .views{margin-block:0;padding-bottom:18px;text-align:center;font-size:12px;color:var(--muted)}.views b{font-variant-numeric:tabular-nums}
